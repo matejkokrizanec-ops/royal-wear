@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Royal Wear – Parfumi & Oblačila</title>
+<meta name="description" content="Royal Wear – prodaja parfumov in oblačil. Kakovost, stil in ugodne cene.">
+
+<style>
+:root{
+  --bg:#0b1220;
+  --card:#111a2e;
+  --text:#e8eefc;
+  --muted:#b8c4e6;
+  --accent:#d4af37; /* zlata barva */
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
+  background:linear-gradient(180deg,#070b14,var(--bg));
+  color:var(--text);
+}
+.wrap{max-width:1000px;margin:auto;padding:25px}
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 0;
+}
+.brand{
+  font-weight:700;
+  font-size:20px;
+  color:var(--accent);
+}
+.btn{
+  display:inline-block;
+  padding:10px 15px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+}
+.primary{background:var(--accent);color:black}
+.ghost{border:1px solid rgba(255,255,255,.2)}
+.hero{
+  padding:40px 0;
+}
+.card{
+  background:rgba(17,26,46,.8);
+  border-radius:18px;
+  padding:20px;
+  margin-bottom:20px;
+}
+h1{
+  font-size:34px;
+  margin-bottom:10px;
+}
+p{color:var(--muted);line-height:1.6}
+.grid{
+  display:grid;
+  gap:15px;
+}
+.badge{
+  display:inline-block;
+  padding:6px 10px;
+  border-radius:999px;
+  border:1px solid rgba(255,255,255,.2);
+  font-size:13px;
+  margin:5px 5px 0 0;
+}
+ul{padding-left:18px;color:var(--muted)}
+footer{
+  text-align:center;
+  margin-top:30px;
+  font-size:13px;
+  opacity:.6;
+}
+a{color:var(--accent);text-decoration:none}
+@media(min-width:768px){
+  .grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">Royal Wear</div>
+  <div>
+    <a class="btn ghost" href="#ponudba">Ponudba</a>
+    <a class="btn primary" href="#kontakt">Kontakt</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="card">
+    <h1>Royal Wear – <span style="color:var(--accent)">Stil in Eleganca</span></h1>
+    <p>
+      Prodaja kakovostnih parfumov in modnih oblačil.
+      Premium izdelki po dostopnih cenah.
+    </p>
+
+    <a class="btn primary" href="tel:070287684">Pokliči: 070 287 684</a>
+    <a class="btn ghost" href="mailto:matejkokrizanec@gmail.com">Pošlji email</a>
+
+    <div>
+      <span class="badge">✔ Originalni parfumi</span>
+      <span class="badge">✔ Modna oblačila</span>
+      <span class="badge">✔ Ugodne cene</span>
+    </div>
+  </div>
+</section>
+
+<section id="ponudba" class="grid">
+  <div class="card">
+    <h2>Parfumi</h2>
+    <p>Široka izbira moških in ženskih parfumov priznanih znamk.</p>
+  </div>
+
+  <div class="card">
+    <h2>Oblačila</h2>
+    <p>Moderna in kakovostna oblačila za vsak stil.</p>
+  </div>
+</section>
+
+<section id="kontakt" class="card">
+  <h2>Kontakt</h2>
+  <p><strong>Telefon:</strong> <a href="tel:070287684">070 287 684</a></p>
+  <p><strong>Email:</strong> <a href="mailto:matejkokrizanec@gmail.com">matejkokrizanec@gmail.com</a></p>
+  <p><strong>Delovni čas:</strong> Ponedeljek – Nedelja, 7:00 – 19:00</p>
+</section>
+
+<footer>
+  © <span id="year"></span> Royal Wear. Vse pravice pridržane.
+</footer>
+
+</div>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
